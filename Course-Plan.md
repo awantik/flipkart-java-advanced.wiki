@@ -262,37 +262,37 @@ Graphs
  Exercises
                       
 ###Collections - doing it Java 8 way
- List - ArrayList, LinkedList
- Set - HashSet, TreeSet
- Map - HashMap, TreeMap
+* List - ArrayList, LinkedList
+* Set - HashSet, TreeSet
+* Map - HashMap, TreeMap
 
 ###Custom Annotation & Reflexion
- Annotation
- Creation of annotation
- Reflexion
- Writing driver code with reflexion
+* Annotation
+* Creation of annotation
+* Reflexion
+* Writing driver code with reflexion
 
 ###JDBC
- Using MySQL database & doing JDBC queries
- Understanding Hibernate & other ORM
- Simple example of hibernate.
- Understanding Caching
+* Using MySQL database & doing JDBC queries
+* Understanding Hibernate & other ORM
+* Simple example of hibernate.
+* Understanding Caching
 
 ###Muti-Threading
-Threads
-Creating Threads
-Thread Priority
-Thread Synchronization
-Deadlocks
+* Threads
+* Creating Threads
+* Thread Priority
+* Thread Synchronization
+* Deadlocks
 
 ###Lambda in Java 8
-What & Why
-Functional Interfaces
-Writing lambda expressions
-Difference between lambda
+* What & Why
+* Functional Interfaces
+* Writing lambda expressions
+* Difference between lambda
 
 ###Streams in Java 8
-Why
-Understanding streams
-Parallel Stream
+* Why
+* Understanding streams
+* Parallel Stream
 
