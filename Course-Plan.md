@@ -1,5 +1,6 @@
 Project Details : Developing a multi-user shopping cart using various algorithms & finding complexity & performance on scaled test case. 
 
+##Day 1
 ###Programming Java
 * Getting Started - Types, Classes, Objects                              
 * Strings, Wrappers, Arrays, and Enum Types              
@@ -57,6 +58,7 @@ Project Details : Developing a multi-user shopping cart using various algorithms
 * Cloning Linked Lists                         
 * Design Problem: Storing items in E-Kart in an Array. Keeping storage functionality modular for further enhancements.
 
+##Day 2
 ###Recursion - Fundamental of designing next level of data structures
 * Illustrative Examples                           
 * The Factorial Function                                            
@@ -113,6 +115,7 @@ Project Details : Developing a multi-user shopping cart using various algorithms
  Using a List with the Move-to-Front Heuristic           
  Design Problem: Changing storage functionality to list data structures & realizing benefits over array 
 
+##Day 3
 ###Trees
 General Trees                                
  Tree Definitions and Properties                   
@@ -182,6 +185,7 @@ Binary Search Trees
  Java Implementation                        
  Exercises                                  
 
+##Day 4
 ###Sorting and Selection 
  Merge-Sort                                 
  Divide-and-Conquer                         
@@ -202,6 +206,7 @@ Binary Search Trees
  Analyzing Randomized Quick-Select                
  Exercises                                  
 
+##Day 5
 ###Text Processing
  Abundance of Digitized Text                       
  Notations for Character Strings                   
@@ -222,7 +227,7 @@ Binary Search Trees
  DNA and Text Sequence Alignment                
  Exercises                  
 
-
+##Day 6
 ###Graph Algorithms
 Graphs                                    
  The Graph ADT                           
@@ -260,7 +265,8 @@ Graphs
  External-Memory Sorting                         
  Multiway Merging                          
  Exercises
-                      
+       
+##Day 7               
 ###Collections - doing it Java 8 way
 * List - ArrayList, LinkedList
 * Set - HashSet, TreeSet
@@ -277,7 +283,10 @@ Graphs
 * Understanding Hibernate & other ORM
 * Simple example of hibernate.
 * Understanding Caching
+* NoSQL with Hibernate
 
+
+##Day 8
 ###Muti-Threading
 * Threads
 * Creating Threads
